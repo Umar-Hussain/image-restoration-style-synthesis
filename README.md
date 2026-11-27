@@ -1,4 +1,4 @@
-# GenAI Assignment #1: Multi-Task Image Restoration & Conditional Style Synthesis
+# Multi-Task Image Restoration & Conditional Style Synthesis
 
 Unified Generative AI suite covering:
 1. **Task 1: Universal Multi-Corruption Denoising Autoencoder** (bottleneck compression for clean, salt-and-pepper, Gaussian blur, and rectangular occlusion).
@@ -11,7 +11,7 @@ Unified Generative AI suite covering:
 
 ## Directory Layout
 ```text
-genai-assignment/
+image-restoration-style-synthesis/
 ├── backend/                  # FastAPI REST backend
 │   ├── main.py               # API routes (/api/universal-restore, hard-route, soft-moe, face-to-sketch, corrupt)
 │   ├── inference.py          # ONNX Runtime graph execution and pre/post-processing

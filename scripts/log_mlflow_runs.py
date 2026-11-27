@@ -1,5 +1,5 @@
 """
-MLflow run logger script for GenAI Assignment #1
+MLflow run logger script for the image restoration project
 Generates local MLflow runs for all 4 tasks with metrics, parameters, and model artifacts.
 """
 import os
@@ -7,7 +7,7 @@ import json
 import mlflow
 
 def log_all_runs():
-    mlflow.set_experiment("GenAI_Assignment_1_Restoration_and_GAN")
+    mlflow.set_experiment("Restoration_and_GAN")
 
     # Task 1: Universal Autoencoder
     with mlflow.start_run(run_name="Task1_Universal_Autoencoder"):
